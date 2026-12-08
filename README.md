@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Nikhil Maurya — Founder of Cyntrova and computer science undergraduate at the University of Delhi" width="100%" />
+  <img src="hero.png" alt="Nikhil Maurya — Founder of Cyntrova and computer science undergraduate at the University of Delhi" width="100%" />
 </p>
 
 <p align="center">
@@ -17,6 +17,11 @@ I'm a B.Tech Computer Science student at the Faculty of Technology, University o
 My current focus is financial workflow automation, software quality, backend systems and applied AI. I am open to remote, part-time internship opportunities in software engineering, product engineering and AI product quality.
 
 ## 01 / Building Cyntrova
+
+<p align="center">
+  <a href="https://cyntrova.com"><img src="cyntrova.png" alt="Concept artwork for Cyntrova, AI-native accounting and financial automation" width="75%" /></a>
+</p>
+
 
 **AI-native accounting and financial workflows for Indian businesses.**
 
@@ -69,6 +74,8 @@ Cyntrova is a product in development, designed to reduce repetitive accounting w
 I use AI-assisted development while working towards stronger independent implementation, debugging and verification skills.
 
 ## 04 / Connect
+
+<p align="center"><img src="collaboration.png" alt="Open to internships and collaborations" width="100%" /></p>
 
 I'm interested in working with teams building useful AI products and reliable software. Open to learning, collaboration and internship conversations.
 
