@@ -1,86 +1,50 @@
-<p align="center">
-  <img src="hero.png" alt="Nikhil Maurya — Founder of Cyntrova and computer science undergraduate at the University of Delhi" width="100%" />
-</p>
+# Nikhil Maurya
 
-<p align="center">
-  <a href="https://cyntrova.com"><strong>Cyntrova ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nikhil23maurya?tab=repositories">Repositories ↗</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/nikhil23maurya">GitHub ↗</a>
-</p>
+**Founder, Cyntrova · Computer Science undergraduate, University of Delhi**
 
-## About me
+Building software at the intersection of AI, financial operations and reliable engineering.
 
-I'm a B.Tech Computer Science student at the Faculty of Technology, University of Delhi (Class of 2029), and the founder of **Cyntrova**. I am interested in building practical AI-enabled products, understanding how software behaves in real-world conditions, and developing strong engineering fundamentals.
+[cyntrova.com](https://cyntrova.com) · [LinkedIn](https://www.linkedin.com/in/nikhil23maurya/) · [Email](mailto:nikhil23maurya@gmail.com)
 
-My current focus is financial workflow automation, software quality, backend systems and applied AI. I am open to remote, part-time internship opportunities in software engineering, product engineering and AI product quality.
+## Currently building
 
-## 01 / Building Cyntrova
+### [Cyntrova](https://cyntrova.com)
 
-<p align="center">
-  <a href="https://cyntrova.com"><img src="cyntrova.png" alt="Concept artwork for Cyntrova, AI-native accounting and financial automation" width="75%" /></a>
-</p>
+An AI-native financial operating system designed for Indian businesses and their accountants. The goal is to connect business transactions, accounting, automation and collaboration in one workspace.
 
+- AI-assisted invoice extraction, validation and review.
+- Accounting workflows, bank reconciliation and financial reporting.
+- Asynchronous processing, regression testing and data integrity.
 
-**AI-native accounting and financial workflows for Indian businesses.**
+**[Product website](https://cyntrova.com)** · [Windows desktop releases](https://github.com/nikhil23maurya/cyntrova-desktop-releases)
 
-Cyntrova is a product in development, designed to reduce repetitive accounting work through intelligent document processing and structured financial workflows.
+## Selected work
 
-| Product focus | Engineering focus |
+| Project | What it does |
 | :--- | :--- |
-| Invoice ingestion and accounting workflows | OCR output validation and regression testing |
-| Bank transaction reconciliation | Reliable asynchronous processing |
-| Financial reporting and collaboration | Data integrity and edge-case handling |
+| [PGOne](https://github.com/nikhil23maurya/Safehouse-PG) | Mobile-first accommodation management, with relational data models, rent invoicing and payment verification. Android testing build. |
+| [Canopy](https://github.com/nikhil23maurya/Canopy-Project) | Browser-based lossless compression using canonical Huffman coding, CRC32 verification and reproducible benchmarks. |
+| [Adoptra](https://github.com/nikhil23maurya/Adoptra) | AI-assisted market research and reproducible agent-based technology adoption simulations. Academic exploration. |
 
-**[Explore Cyntrova ↗](https://cyntrova.com)**
+<details>
+<summary>Explore an actual project preview — Adoptra</summary>
+<p>
+<a href="https://github.com/nikhil23maurya/Adoptra"><img src="https://raw.githubusercontent.com/nikhil23maurya/Adoptra/main/docs/images/adoptra-preview.png" alt="Actual Adoptra application interface from the project repository" width="100%" /></a>
+</p>
+</details>
 
-## 02 / Selected projects
+## Engineering interests
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/nikhil23maurya/Safehouse-PG">PGOne ↗</a></h3>
-<p><strong>Accommodation management</strong></p>
-<p>Mobile-first workflows for room occupancy, resident records, rent invoices and payment tracking. Android testing build; not a public production release.</p>
-<p><code>Node.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/nikhil23maurya/Canopy-Project">Canopy ↗</a></h3>
-<p><strong>Lossless file compression</strong></p>
-<p>Academic project using canonical Huffman coding, bit packing, Web Workers and CRC32 verification. Includes reproducible benchmarks.</p>
-<p><code>JavaScript</code> <code>Algorithms</code> <code>Web Workers</code></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h3><a href="https://github.com/nikhil23maurya/Adoptra">Adoptra ↗</a></h3>
-<p><strong>AI-assisted market research &amp; agent-based simulation</strong></p>
-<p>Explores technology adoption through seeded simulations, network structures and scenario comparisons. AI assists research; the mathematical engine calculates adoption outcomes. An exploratory academic project, not a validated forecasting system.</p>
-<p><code>TypeScript</code> <code>Agent-based modeling</code> <code>SQLite</code> <code>Applied AI</code></p>
-</td>
-</tr>
-</table>
+**Foundations:** C, Python, JavaScript, SQL, data structures and algorithms.
 
-## 03 / Technical interests & learning
+**Product experience:** React, Node.js, PostgreSQL, Prisma, Azure and AI-assisted development.
 
-| Area | Technologies and concepts |
-| :--- | :--- |
-| Programming fundamentals | C · Python · JavaScript · SQL · Data structures & algorithms |
-| Product development exposure | React · Node.js · PostgreSQL · Prisma |
-| Applied AI & cloud exposure | Document extraction · Structured AI output · Microsoft Azure |
-| Developing deeper skills | Git · API testing · automated testing · backend engineering |
+**Current learning:** API testing, software quality, test automation and backend engineering.
 
-I use AI-assisted development while working towards stronger independent implementation, debugging and verification skills.
+## Education & opportunities
 
-## 04 / Connect
+B.Tech in Computer Science and Engineering · Faculty of Technology, University of Delhi · Expected 2029.
 
-<p align="center"><img src="collaboration.png" alt="Open to internships and collaborations" width="100%" /></p>
+Open to remote, part-time internships in software engineering, product engineering and AI product quality.
 
-I'm interested in working with teams building useful AI products and reliable software. Open to learning, collaboration and internship conversations.
-
-**[Cyntrova](https://cyntrova.com)** · **[GitHub repositories](https://github.com/nikhil23maurya?tab=repositories)**
-
----
-
-<p align="center"><sub>Build useful things. Verify the details. Keep improving.</sub></p>
+[Get in touch](mailto:nikhil23maurya@gmail.com)
